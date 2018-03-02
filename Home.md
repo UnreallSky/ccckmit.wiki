@@ -1,12 +1,6 @@
-Welcome to the ccckmit wiki!
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset="utf-8">
-<title>菜鳥教程(runoob.com)</title>
-</head>
+
 <body>
-    <h1>我的第一個標題</h1>
-    <p>我的第一個段落。</p>
+    <h1>aaaaaaaaaaa</h1>
+    <p>aaaaaaaaaaaa</p>
 </body>
 </html>
